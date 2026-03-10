@@ -1,0 +1,37 @@
+{
+  "name": "apryse-memory-leak-testing",
+  "version": "1.0.0",
+  "description": "Memory leak testing and fix for Apryse WebViewer (PDFTron) using Memlab",
+  "main": "index.js",
+  "scripts": {
+    "test:memory": "ts-node ./tools/testMemoryLeaks/testMemoryLeaks.ts"
+  },
+  "keywords": [
+    "apryse",
+    "pdftron",
+    "webviewer",
+    "memory-leak",
+    "memlab",
+    "testing",
+    "performance"
+  ],
+  "author": "Gregorio Garcia",
+  "license": "MIT",
+  "dependencies": {
+    "@memlab/api": "^1.1.40",
+    "@memlab/core": "^1.1.40",
+    "@memlab/e2e": "^1.1.40",
+    "dotenv": "^16.0.0",
+    "memlab": "^1.1.40",
+    "yargs": "^17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/yargs": "^17.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
